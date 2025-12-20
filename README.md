@@ -54,13 +54,6 @@
 
 ---
 
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=cristiarazvan&show_icons=true&theme=default" alt="GitHub Stats">
-</p>
-
----
-
 <!-- Sneak -->   
 <p align="center">
 <a href="https://gitstar-ranking.com/Fovvy" title="Snek 🐍"><img width="500" src="https://raw.githubusercontent.com/Lissy93/Lissy93/master/assets/github-snake.svg" /></a>
