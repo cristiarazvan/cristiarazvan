@@ -21,37 +21,28 @@
 
 ### Tech Stack
 
-**Languages**
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://www.javascript.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-[![C++](https://img.shields.io/static/v1?label=&message=C%2B%2B&color=00599C&logo=cplusplus&logoColor=FFFFFF)](https://isocpp.org/)
-[![Python](https://img.shields.io/static/v1?label=&message=Python&color=3776AB&logo=python&logoColor=FFFFFF)](https://www.python.org/)
-[![C#](https://img.shields.io/static/v1?label=&message=C%23&color=239120&logo=csharp&logoColor=FFFFFF)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=F7DF1E&logo=javascript&logoColor=000000)](https://www.javascript.com/)
-[![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=3178C6&logo=typescript&logoColor=FFFFFF)](https://www.typescriptlang.org/)
+[![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet)
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-**Frameworks & Libraries**
+[![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-[![.NET](https://img.shields.io/static/v1?label=&message=.NET&color=512BD4&logo=dotnet&logoColor=FFFFFF)](https://dotnet.microsoft.com/)
-[![ASP.NET](https://img.shields.io/static/v1?label=&message=ASP.NET&color=512BD4&logo=dotnet&logoColor=FFFFFF)](https://dotnet.microsoft.com/apps/aspnet)
-[![React](https://img.shields.io/static/v1?label=&message=React&color=61DAFB&logo=react&logoColor=000000)](https://reactjs.org/)
-[![Next.js](https://img.shields.io/static/v1?label=&message=Next.js&color=000000&logo=nextdotjs&logoColor=FFFFFF)](https://nextjs.org/)
-[![Node.js](https://img.shields.io/static/v1?label=&message=Node.js&color=339933&logo=nodedotjs&logoColor=FFFFFF)](https://nodejs.org/)
-[![Express](https://img.shields.io/static/v1?label=&message=Express&color=000000&logo=express&logoColor=FFFFFF)](https://expressjs.com/)
-[![TailwindCSS](https://img.shields.io/static/v1?label=&message=Tailwind%20CSS&color=06B6D4&logo=tailwindcss&logoColor=FFFFFF)](https://tailwindcss.com/)
-
-**Databases**
-
-[![SQL Server](https://img.shields.io/static/v1?label=&message=SQL%20Server&color=CC2927&logo=microsoftsqlserver&logoColor=FFFFFF)](https://www.microsoft.com/sql-server)
-[![PostgreSQL](https://img.shields.io/static/v1?label=&message=PostgreSQL&color=4169E1&logo=postgresql&logoColor=FFFFFF)](https://www.postgresql.org/)
-
-**Tools & Environment**
-
-[![Git](https://img.shields.io/static/v1?label=&message=Git&color=F05032&logo=git&logoColor=FFFFFF)](https://git-scm.com/)
-[![Docker](https://img.shields.io/static/v1?label=&message=Docker&color=2496ED&logo=docker&logoColor=FFFFFF)](https://docker.com/)
-[![Linux](https://img.shields.io/static/v1?label=&message=Linux&color=FCC624&logo=linux&logoColor=FFFFFF)](https://www.linux.org/)
-[![Neovim](https://img.shields.io/static/v1?label=&message=Neovim&color=57A143&logo=neovim&logoColor=FFFFFF)](https://neovim.io/)
-[![tmux](https://img.shields.io/static/v1?label=&message=tmux&color=1BB91F&logo=tmux&logoColor=FFFFFF)](https://github.com/tmux/tmux)
-[![Ghostty](https://img.shields.io/static/v1?label=&message=Ghostty&color=000000&logo=ghostery&logoColor=FFFFFF)](https://ghostty.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
+[![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)](https://neovim.io/)
+[![tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)](https://github.com/tmux/tmux)
+[![Ghostty](https://img.shields.io/badge/Ghostty-000000?style=for-the-badge&logo=ghostery&logoColor=white)](https://ghostty.org/)
 
 ---
 
@@ -64,7 +55,7 @@
 ---
 
 ### Contribution Snake
-
+<!-- Sneak -->   
 <p align="center">
-<img src="https://raw.githubusercontent.com/cristiarazvan/cristiarazvan/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+<a href="https://gitstar-ranking.com/Fovvy" title="Snek 🐍"><img width="500" src="https://raw.githubusercontent.com/Lissy93/Lissy93/master/assets/github-snake.svg" /></a>
 </p>
